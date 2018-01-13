@@ -49,8 +49,7 @@
 ## Внешние ссылки
 - Спека от Яндекса по share: https://tech.yandex.ru/share/
 - Firebase api https://firebase.google.com/docs/reference/
-- 
-
+- JSON схема объекта события
 ```{
   "events" : {
     "-Ki4GG4nO21lU-I-Cy5L" : {
