@@ -16,5 +16,7 @@
 - Создание аккаунта firebase
 - 
 
-## 
+## Внешние ссылки
+- Спека от Яндекса по share: https://tech.yandex.ru/share/
+- 
 
